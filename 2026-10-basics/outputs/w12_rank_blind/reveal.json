@@ -1,0 +1,21 @@
+{
+  "models": {
+    "A": {
+      "rank": 8,
+      "checkpoint": "outputs/w12_lora_r8/checkpoint-200",
+      "sha256": "c1b7479e9db6286a8e508a1e26d18c0e8a1c52c792a56e6cbfda09917f572af3"
+    },
+    "B": {
+      "rank": 16,
+      "checkpoint": "outputs/w12_lora_r16/checkpoint-200",
+      "sha256": "8d996bae99badcb2efd5e70bdbdd8ff6b14615d28d88130fe1f8e780364990cd"
+    }
+  },
+  "base": "D:\\Agent learning\\aigc-intern-roadmap\\2026-10-basics\\models\\qwen2.5-0.5b-instruct",
+  "prompt": "raw question",
+  "padding_side": "left",
+  "max_input_tokens": 384,
+  "max_new_tokens": 256,
+  "batch_size": 3,
+  "do_sample": false
+}

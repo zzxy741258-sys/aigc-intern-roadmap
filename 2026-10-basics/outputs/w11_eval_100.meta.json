@@ -1,0 +1,12 @@
+{
+  "n": 100,
+  "sources": {
+    "w9_heldout_clean": 98,
+    "w9_sft_val_clean_sampled": 2
+  },
+  "seed": 42,
+  "sha256": "8d7014b99acc94c5846659dc89df55737bfdc4a975906f345b244a5135dbb4c3",
+  "bytes": 86486,
+  "depends_on": "W9 三集合去重结论（train/val/heldout 两两比，Jaccard>=0.6 已清）",
+  "leak_check": "test_official 前 200 条零污染（w11_leak_check.py 2026.11.21）"
+}

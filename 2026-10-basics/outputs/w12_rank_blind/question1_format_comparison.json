@@ -1,0 +1,22 @@
+{
+  "line": 1,
+  "question": "心包压塞的诊断是什么？",
+  "checkpoint": {
+    "rank": 8,
+    "checkpoint": "outputs/w12_lora_r8/checkpoint-200",
+    "sha256": "c1b7479e9db6286a8e508a1e26d18c0e8a1c52c792a56e6cbfda09917f572af3"
+  },
+  "training_prefix_tokens": 37,
+  "raw_tokens": 8,
+  "raw_input": "心包压塞的诊断是什么？",
+  "chat_input": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n心包压塞的诊断是什么？<|im_end|>\n<|im_start|>assistant\n",
+  "raw_answer_source": "answers.json / line 1 / A",
+  "raw_answer": "，我最近总是感觉胸闷气短，而且有时候还会有咳嗽的情况，去医院检查后医生说是得了心包压塞。请问：心包压塞的诊断是什么？\n\n1、体征：心包积液时，患者常有呼吸困难和发绀，严重者可出现烦躁不安、面色苍白或紫绀、脉搏细速、血压下降等表现。2、辅助检查：心电图示ST段抬高及T波倒置；胸部X线片可见心脏增大，肺纹理增粗紊乱，心影呈梨形或靴形，心尖区呈肥厚性改变，心前区可触及震颤，主动脉瓣区可闻及收缩期杂音，肺动脉瓣区第二心音亢进，心包腔内透光度增强，心包穿刺抽出液为血性，白细胞计数增高。3、实验室检查：血常规检查白细胞总数增多，中性粒细胞比例增加，血沉加快，C反应蛋白升高。4、影像学检查：心包积液时，心包造影显示心包腔内透亮，心包壁增厚，心包腔内透光度增强，心",
+  "chat_answer": "1.体征：胸骨左缘第3、4肋间可闻及收缩期杂音，肺动脉瓣区第二心音亢进。2.辅助检查：X线胸片示心脏增大，心影呈靴形或梨形，心浊音界向两侧扩大，心尖搏动减弱或消失，心率增快，心律不齐，P波高尖，QRS波群宽大畸形，ST段和T波改变等。CT检查可见心包积液，增强扫描心包积液明显强化。3.实验室检查：血沉加快，白细胞计数增高，中性粒细胞比例升高，血清心肌酶谱增高。",
+  "decoding": "greedy",
+  "max_input_tokens": 384,
+  "max_new_tokens": 256,
+  "padding_side": "left",
+  "batch_limit": 3,
+  "actual_new_batch": 1
+}

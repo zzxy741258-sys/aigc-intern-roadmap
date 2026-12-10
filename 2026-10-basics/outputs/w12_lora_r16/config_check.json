@@ -1,0 +1,29 @@
+{
+  "base": "models/qwen2.5-0.5b-instruct",
+  "r": 16,
+  "alpha": 32,
+  "scale": [
+    2.0
+  ],
+  "targets": [
+    "k_proj",
+    "o_proj",
+    "q_proj",
+    "v_proj"
+  ],
+  "dropout": 0.05,
+  "seed": 42,
+  "ntrain": 800,
+  "nval": 200,
+  "length": 192,
+  "batch": 4,
+  "accum": 2,
+  "lr": 0.0002,
+  "schedule": "cosine",
+  "warmup": 10,
+  "epochs": 2.0,
+  "steps": 200,
+  "trainable": 2162688,
+  "train_sha256": "547b2e2cb395b5f920840f5ce26bdd921d03202b73dee161b58069ca9ca8d95e",
+  "val_sha256": "57101de447ec1f235db6be5ed8cdfef9dd6b3dcaf579c75c8c25870e362fd568"
+}

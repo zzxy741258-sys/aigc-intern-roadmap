@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "sampling": "random.Random(42).sample(eligible_pool_rows_in_file_order, 2)",
+  "eligible": 54342,
+  "pool": "outputs\\w9_pool.json",
+  "pool_sha256": "ec29af91b0a505ea9e4d981a769ea7eafb27c623ad874186831e03e66f2a72e0",
+  "v1_sha256": "8d7014b99acc94c5846659dc89df55737bfdc4a975906f345b244a5135dbb4c3",
+  "v2_sha256": "bbf847dad0e31c1adf3ad0ec05aa35a07819276082c8fb15f2fc05811850268d",
+  "retained_ids": [
+    0,
+    97
+  ],
+  "new_rows": [
+    {
+      "id": 98,
+      "upstream_idx": 278616,
+      "question": "服用复方蛇胆川贝散须注意的事项"
+    },
+    {
+      "id": 99,
+      "upstream_idx": 47916,
+      "question": "泛影葡胺注射液禁忌症是什么？"
+    }
+  ],
+  "excluded_sources": [
+    "w11_eval_100",
+    "w9_sft_train",
+    "w9_sft_train_clean",
+    "w10_multiform",
+    "w9_sft_val",
+    "w9_sft_val_clean"
+  ],
+  "overlaps": {
+    "w9_sft_train": 0,
+    "w9_sft_train_clean": 0,
+    "w10_multiform": 0,
+    "w9_sft_val": 0,
+    "w9_sft_val_clean": 0
+  },
+  "unique_questions": 100
+}

@@ -1,0 +1,19 @@
+{
+  "tag": "base",
+  "model": "D:\\Agent learning\\aigc-intern-roadmap\\2026-10-basics\\models\\qwen2.5-0.5b-instruct",
+  "tokenizer": "D:\\Agent learning\\aigc-intern-roadmap\\2026-10-basics\\models\\qwen2.5-0.5b-instruct",
+  "eval_set_sha256": "bbf847dad0e31c1adf3ad0ec05aa35a07819276082c8fb15f2fc05811850268d",
+  "pred_sha256": "6882feed3cac4014ed8901f3d29c3d9ddebb8a17b4b50f0982be1af178f443aa",
+  "reused_from_sha256": "84011e2476a413796b9abdab44770d6b2f5136c046689a53a8721741ea49cd1c",
+  "reused_count": 98,
+  "generated_ids": [
+    98,
+    99
+  ],
+  "batch_size": 8,
+  "max_new": 256,
+  "do_sample": false,
+  "padding_side": "left",
+  "max_input_tokens": 384,
+  "dtype": "bfloat16"
+}

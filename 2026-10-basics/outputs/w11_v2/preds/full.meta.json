@@ -1,0 +1,19 @@
+{
+  "tag": "full",
+  "model": "outputs/w10_full/final",
+  "tokenizer": "D:\\Agent learning\\aigc-intern-roadmap\\2026-10-basics\\models\\qwen2.5-0.5b-instruct",
+  "eval_set_sha256": "bbf847dad0e31c1adf3ad0ec05aa35a07819276082c8fb15f2fc05811850268d",
+  "pred_sha256": "5409ac022e1cbb5fafecc071e1c54b36f283d49ba53233729984ff4c3665b2cd",
+  "reused_from_sha256": "1e7962a6504833547a314ae99f1bd63712f169765fca5c0d4c0de0df46c9e8b5",
+  "reused_count": 98,
+  "generated_ids": [
+    98,
+    99
+  ],
+  "batch_size": 8,
+  "max_new": 256,
+  "do_sample": false,
+  "padding_side": "left",
+  "max_input_tokens": 384,
+  "dtype": "bfloat16"
+}

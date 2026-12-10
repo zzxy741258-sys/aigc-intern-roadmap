@@ -1,0 +1,13 @@
+{
+  "tag": "base",
+  "n": 100,
+  "model": "D:\\Agent learning\\aigc-intern-roadmap\\2026-10-basics\\models\\qwen2.5-0.5b-instruct",
+  "lora": null,
+  "max_new": 256,
+  "batch_size": 8,
+  "do_sample": false,
+  "eval_set": "D:\\Agent learning\\aigc-intern-roadmap\\2026-10-basics\\outputs\\w11_eval_100.jsonl",
+  "eval_set_sha256": "8d7014b99acc94c5846659dc89df55737bfdc4a975906f345b244a5135dbb4c3",
+  "gen_seconds": 177.4,
+  "pred_sha256": "84011e2476a413796b9abdab44770d6b2f5136c046689a53a8721741ea49cd1c"
+}

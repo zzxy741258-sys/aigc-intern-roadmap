@@ -1,0 +1,13 @@
+{
+  "tag": "qlora",
+  "n": 100,
+  "model": "D:\\Agent learning\\aigc-intern-roadmap\\2026-10-basics\\models\\qwen2.5-0.5b-instruct",
+  "lora": "outputs/w10_qlora/final",
+  "max_new": 256,
+  "batch_size": 8,
+  "do_sample": false,
+  "eval_set": "D:\\Agent learning\\aigc-intern-roadmap\\2026-10-basics\\outputs\\w11_eval_100.jsonl",
+  "eval_set_sha256": "8d7014b99acc94c5846659dc89df55737bfdc4a975906f345b244a5135dbb4c3",
+  "gen_seconds": 155.9,
+  "pred_sha256": "8b37193e3cc85497de1d369405e2146f11bcabd39f1708631a619eeb10abb95c"
+}

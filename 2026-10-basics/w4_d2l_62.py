@@ -22,10 +22,7 @@ class Conv2D(nn.Module):
 # K = torch.tensor([[0.0, 1.0], [2.0, 3.0]])
 # print(corr2d(X, K))
 X = torch.ones((6,8))
-for i in range(X.shape[0]):
-    for j in range(X.shape[1]):
-        if i==j:
-            X[i,j] = 0
+X[:, 2:6] = 0
 
 K = torch.tensor([[1.0,-1.0]])
 Y = corr2d(X, K)

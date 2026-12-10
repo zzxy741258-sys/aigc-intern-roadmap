@@ -1,0 +1,10 @@
+{
+  "n": 100,
+  "model": "glm-5.3-flash",
+  "reasoning_effort": "low",
+  "align_key": "sha256(q.strip())[:12]",
+  "prompt_sys": "你是评分细则制定者。从【参考答案】中抽出 4-6 条互相独立、不重叠的要点，\n每条不超过 15 字，按重要程度排序，覆盖参考的主要信息。\n\n只输出 JSON：{\"points\":[\"要点1\",\"要点2\"]}",
+  "sha256": "a17fdf0eca5903cd9b5dcd797a907ea27a8ef0c2037e7869b511311eeb3d17c5",
+  "bytes": 27784,
+  "note": "四组模型判分必须读这份要点，不要重新抽"
+}

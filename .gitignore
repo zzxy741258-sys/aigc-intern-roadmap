@@ -18,3 +18,16 @@ Thumbs.db
 *.log
 **/data/
 *.tar.gz
+
+# 模型权重与训练产物（体积过大，不入库；按 README 本地下载 / 重跑生成）
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.h5
+**/models/
+**/checkpoint-*/
+**/tokenizer.json
+**/*_pool.json
