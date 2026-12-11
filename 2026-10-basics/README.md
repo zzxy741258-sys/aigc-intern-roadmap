@@ -20,6 +20,8 @@ W9/W10 用华佗医疗百科问答对 Qwen2.5-0.5B-Instruct 做监督微调。W1
 
 同题提示、分词和生成设置一致。两份回答匿名展示，按参考要点判 0（未覆盖）、1（部分覆盖）、2（基本覆盖），三题锁分后揭晓。唯一分差来自第 3 题“心包囊肿与心包憩室的病因是什么？”（导师协助评分）。秩 16 答到“其发生的原因目前尚未完全明了”，却漏掉胚胎期间隙未融合或部分融合如何分别形成两种病变；秩 8 罗列感染、肿瘤等病因，两组都未讲清参考机制。一次训练、一个种子、三道顺序选取的题，仅能支持这次验证观察。W11 v2 的 100 道留出题保留作 W12 最终评测。[盲评记录](outputs/w12_rank_blind/human_scores.jsonl) · [验证曲线](outputs/w12_rank_report/validation_loss.png) · [一页结论](outputs/w12_rank_report/结论.pdf)
 
+<a id="w12-reproduce"></a>
+
 ### 复现
 
 从 Git 仓库根目录进入实验目录。以下命令适用于 PowerShell，后续相对路径均从这里起算。
@@ -28,11 +30,13 @@ W9/W10 用华佗医疗百科问答对 Qwen2.5-0.5B-Instruct 做监督微调。W1
 cd 2026-10-basics
 ```
 
-**从已有预测重新评分（只需 Python 标准库）。** 输入为 `outputs/w11_v2/preds/base.jsonl` 和 `full.jsonl`（同目录），每行含预测 `pred` 和参考 `ref`。以下命令计算 W11 基座与全量微调的分数，写回同一份结果表。各 100 条，按最长公共子序列计算的字符级 ROUGE-L 综合分分别为 0.129、0.132。[已验证的结果表](outputs/w11_v2/w11_scores.md)
+**从已有预测重新评分（只需 Python 标准库）。** 仓库已包含两份逐行存储的预测和参考答案。以下命令计算 W11 基座与全量微调的分数，并将结果写到临时目录。两组各 100 条，按最长公共子序列计算的字符级 ROUGE-L 综合分分别为 0.129、0.132。[基座预测](outputs/w11_v2/preds/base.jsonl) · [全量微调预测](outputs/w11_v2/preds/full.jsonl) · [归档评分表](outputs/w11_v2/w11_scores.md)
 
 ```powershell
-python src/w11_score.py --tags base full --pred-dir outputs/w11_v2/preds --output outputs/w11_v2/w11_scores.md
+python src/w11_score.py --tags base full --pred-dir outputs/w11_v2/preds --output (Join-Path $env:TEMP 'w12-w11-v2-scores.md')
 ```
+
+周末归档时实际运行了这条命令。临时结果与归档评分表逐字节一致。
 
 **从基座重新训练 W12 两组适配器。** 已验证环境为本机 Conda 环境 `aigc`，Python 3.11.16、PyTorch 2.14.0+cu126、Transformers 5.21.0、参数高效微调库 PEFT 0.21.2、Accelerate 1.15.0，使用一张支持 bfloat16 的 NVIDIA 显卡。两组都需要本地基座权重与分词器目录 `models/qwen2.5-0.5b-instruct/`、原始训练文件 `outputs/w9_sft_train.jsonl`（800 条）及验证文件 `outputs/w9_sft_val.jsonl`（200 条）。重跑使用独立的输出目录。
 
@@ -44,9 +48,7 @@ python src/w10_mode_ft.py --mode lora --r 16 --alpha 32 --seed 42 --bs 4 --accum
 
 **怎样读配置。** 一张卡每次处理 4 条，累积 2 批梯度后更新一次，等于每次更新用 8 条。一轮读完 800 条需要 100 次更新，两轮共 200 次。训练入口把 `--bs`、`--accum`、`--epochs` 分别传给 `per_device_train_batch_size`、`gradient_accumulation_steps`、`num_train_epochs`。本次还显式设置了优先控制停止步数的 `--max-steps 200`，恰好与两轮一致。可在各自输出目录的 `checkpoint-200/trainer_state.json` 中核对 `global_step` 和 `epoch`。[训练入口](src/w10_mode_ft.py) · [原运行配置](outputs/w12_lora_r8/config_check.json)
 
-**准备本地输入。** 重新评分时，从本地 W11 v2 生成产物复制两份完整的 100 行预测到上文的预测目录，保留每行的 `id`、`q`、`ref`、`pred`。选用与 [v2 来源记录](outputs/w11_v2/w11_eval_100.meta.json) 同版的预测；原 W11 的第 98、99 号是旧题。2026-12-10 归档时按上面的评分命令复验，输出与已存结果表逐字节一致。
-
-训练时将 Hugging Face 上 `Qwen/Qwen2.5-0.5B-Instruct` 的完整基座与分词器放入上文的模型目录。可从本地 W9 归档复制原始训练、验证文件，按[训练前记录](outputs/w12_lora_r8/config_check.json)核对 SHA-256；或在有 `datasets` 的环境中先运行 `python src/w9_filter.py` 读取华佗百科问答并构建候选池，再运行 `python src/w9_sample.py` 按固定种子生成训练、验证和留出文件。训练数据版本以指纹为准。
+**准备训练用的本地输入。** 从 Hugging Face 的 `Qwen/Qwen2.5-0.5B-Instruct` 下载完整基座与分词器，放入上文的模型目录。训练、验证文件可从本地 W9 归档复制，也可在安装了 `datasets` 的环境中先运行 `python src/w9_filter.py` 读取华佗百科问答并构建候选池，再运行 `python src/w9_sample.py` 按固定种子生成三个划分。使用安全散列算法 SHA-256 核对数据版本。两条 W12 重跑命令会产生各自的第 200 步检查点和最终适配器。公开模型卡和配置可用于查阅设置，加载模型需要本地权重。[训练前的数据指纹](outputs/w12_lora_r8/config_check.json)
 
 ### W12 周记 · 断点续训与练习
 
@@ -58,7 +60,7 @@ python src/w10_mode_ft.py --mode lora --r 16 --alpha 32 --seed 42 --bs 4 --accum
 
 对“心包压塞的诊断是什么？”使用秩 8 的第 200 步检查点。原盲评直接分词，输入为以问号结尾的 8 个词元。补跑时只把题目放入用户消息，套同一分词器的聊天模板，停在助手角色标记后的换行；所得 37 个词元与训练流程中参考回答开始前的前缀逐个相同。沿用原贪心解码设置并复用原回答 A；原三题同批，本次单题生成。
 
-原回答先续写第一人称病史，之后提到呼吸困难、脉搏细速、血压下降及穿刺抽出血性液体。模板回答直接从“1.体征”起笔，全文提到心率增快、心尖搏动减弱，但漏掉了前述呼吸困难、血压下降和血性穿刺结果，也未写出参考中的静脉压升高或心音遥远。本题的作答角色更清楚，参考要点覆盖未随之改善。本次观察独立于原三题盲评分。[两种输入与完整输出](outputs/w12_rank_blind/question1_format_comparison.json)
+原回答先续写第一人称病史，之后提到呼吸困难、脉搏细速、血压下降及“心包穿刺抽出液为血性”。模板回答直接从“1.体征”起笔，全文提到心率增快、心尖搏动减弱，但漏掉了前述呼吸困难、血压下降和血性穿刺结果，也未写出参考中的静脉压升高或心音遥远。本题的作答角色更清楚，参考要点覆盖未随之改善。本次观察独立于原三题盲评分。[两种输入与完整输出](outputs/w12_rank_blind/question1_format_comparison.json)
 
 ### 历史学习记录
 
