@@ -1,0 +1,12 @@
+{
+  "A": {
+    "rank": 16,
+    "checkpoint": "outputs/w12_lora_r16/checkpoint-200",
+    "sha256": "8d996bae99badcb2efd5e70bdbdd8ff6b14615d28d88130fe1f8e780364990cd"
+  },
+  "B": {
+    "rank": 8,
+    "checkpoint": "outputs/w12_lora_r8/checkpoint-200",
+    "sha256": "c1b7479e9db6286a8e508a1e26d18c0e8a1c52c792a56e6cbfda09917f572af3"
+  }
+}

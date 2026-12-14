@@ -1,0 +1,17 @@
+{
+  "item": 4,
+  "question": "体质性低血压的症状是什么？",
+  "reference": "1.多见于体质瘦弱的女性。可有家族遗传史。病情缓慢而迁延。2.有头晕头痛，视物昏花，心悸气短，神疲乏力，失眠多梦，面色 白等症。3.血压长期低于正常值，收缩压&lt;12kPa(90mmHg)。4.无器质性病变和营养不良的表现。",
+  "source": "model-generated",
+  "rendered_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n体质性低血压的症状是什么？<|im_end|>\n<|im_start|>assistant\n",
+  "input_tokens": 36,
+  "settings": {
+    "max_input_tokens": 384,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "batch_size": 1,
+    "padding_side": "left"
+  },
+  "A": "1、症状：一般无自觉症状，但可有头晕、头痛、心悸、乏力等。2、体征：血压低于正常值，脉压差增大。3、诊断：以血压测量结果为准，必要时可做动态血压监测。4、治疗：对原发性低血压者，应首先考虑是器质性疾病所致，如高血压病、肾上腺皮质功能减退症、甲状腺机能亢进症等，需作相应检查后，再决定是否需要用药。对于继发性低血压，除病因治疗外，还应根据具体情况选择降压药。",
+  "B": "1、症状：一般无自觉症状，但可有头晕、头痛、心悸、乏力等。2、体征：血压低于正常值，脉压差增大。3、诊断：以测得的收缩压低于140mmHg和舒张压低于95mmHg为标准。"
+}

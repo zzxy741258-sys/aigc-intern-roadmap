@@ -1,0 +1,44 @@
+[
+  {
+    "item": 1,
+    "line": 4,
+    "models": {
+      "A": {
+        "checkpoint": "outputs/w13_dpo_smoke/final",
+        "sha256": "10782ab07e9da14092936042f5d162146e445979b3ebe8d7bb3412771f4238a0"
+      },
+      "B": {
+        "checkpoint": "outputs/w12_lora_r8/checkpoint-200",
+        "sha256": "c1b7479e9db6286a8e508a1e26d18c0e8a1c52c792a56e6cbfda09917f572af3"
+      }
+    }
+  },
+  {
+    "item": 2,
+    "line": 5,
+    "models": {
+      "A": {
+        "checkpoint": "outputs/w13_dpo_smoke/final",
+        "sha256": "10782ab07e9da14092936042f5d162146e445979b3ebe8d7bb3412771f4238a0"
+      },
+      "B": {
+        "checkpoint": "outputs/w12_lora_r8/checkpoint-200",
+        "sha256": "c1b7479e9db6286a8e508a1e26d18c0e8a1c52c792a56e6cbfda09917f572af3"
+      }
+    }
+  },
+  {
+    "item": 3,
+    "line": 6,
+    "models": {
+      "A": {
+        "checkpoint": "outputs/w12_lora_r8/checkpoint-200",
+        "sha256": "c1b7479e9db6286a8e508a1e26d18c0e8a1c52c792a56e6cbfda09917f572af3"
+      },
+      "B": {
+        "checkpoint": "outputs/w13_dpo_smoke/final",
+        "sha256": "10782ab07e9da14092936042f5d162146e445979b3ebe8d7bb3412771f4238a0"
+      }
+    }
+  }
+]

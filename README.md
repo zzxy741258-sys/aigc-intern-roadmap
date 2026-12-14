@@ -7,3 +7,5 @@
 - [W12 项目说明与结果](2026-10-basics/README.md#project-one) · [复现命令和输入准备](2026-10-basics/README.md#w12-reproduce)
 - [参数对照表](2026-10-basics/outputs/w12_rank_report/ablation.csv) · [验证损失图](2026-10-basics/outputs/w12_rank_report/validation_loss.png) · [一页实验报告](2026-10-basics/outputs/w12_rank_report/结论.pdf)
 - [秩 8 模型卡](2026-10-basics/outputs/w12_lora_r8/final/README.md) · [秩 16 模型卡](2026-10-basics/outputs/w12_lora_r16/final/README.md)
+
+第 13 周（W13）用 2 对人工核对的问答做了 2 步直接偏好优化（DPO）。一条训练题的同题偏好差上升，三道验证题的回答覆盖则各领先一题、持平一题。[W13 摘要与复现入口](2026-10-basics/README.md#w13-dpo) · [实验报告](2026-10-basics/notes/w13_dpo_report.md)

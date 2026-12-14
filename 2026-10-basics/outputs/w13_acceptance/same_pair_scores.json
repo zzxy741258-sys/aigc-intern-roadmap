@@ -1,0 +1,42 @@
+{
+  "pair": 2,
+  "beta": 0.1,
+  "max_length": 192,
+  "truncation_mode": "keep_start",
+  "mode": "eval / inference_mode",
+  "loss_label_counts": {
+    "chosen": 90,
+    "rejected": 69
+  },
+  "input_sha256": {
+    "outputs\\w13_preference.jsonl": "e9982cb0298a93b6db7101938c2f3aebf44b236238efca42cc78feb4add1a9c8",
+    "outputs\\w12_lora_r8\\checkpoint-200\\adapter_model.safetensors": "c1b7479e9db6286a8e508a1e26d18c0e8a1c52c792a56e6cbfda09917f572af3",
+    "outputs\\w13_dpo_smoke\\final\\adapter_model.safetensors": "10782ab07e9da14092936042f5d162146e445979b3ebe8d7bb3412771f4238a0"
+  },
+  "before": {
+    "chosen": 0.0,
+    "rejected": 0.0,
+    "margin": 0.0,
+    "policy_logps": [
+      -189.05856323242188,
+      -67.66802215576172
+    ],
+    "reference_logps": [
+      -189.05856323242188,
+      -67.66802215576172
+    ]
+  },
+  "after": {
+    "chosen": 0.16182708740234375,
+    "rejected": -0.13737717270851135,
+    "margin": 0.2992042601108551,
+    "policy_logps": [
+      -187.44029235839844,
+      -69.04179382324219
+    ],
+    "reference_logps": [
+      -189.05856323242188,
+      -67.66802215576172
+    ]
+  }
+}

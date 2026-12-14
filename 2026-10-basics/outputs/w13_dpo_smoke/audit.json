@@ -1,0 +1,94 @@
+{
+  "versions": {
+    "trl": "1.20.0",
+    "transformers": "5.21.0",
+    "peft": "0.21.2",
+    "torch": "2.14.0+cu126",
+    "accelerate": "1.15.0",
+    "datasets": "5.1.0"
+  },
+  "base": "models/qwen2.5-0.5b-instruct",
+  "start_checkpoint": "outputs/w12_lora_r8/checkpoint-200",
+  "data_sha256": "e9982cb0298a93b6db7101938c2f3aebf44b236238efca42cc78feb4add1a9c8",
+  "steps": 2,
+  "loss_logs": [
+    {
+      "loss": 0.6931471824645996,
+      "grad_norm": 17.862680435180664,
+      "learning_rate": 5e-05,
+      "entropy": 2.649152994155884,
+      "num_tokens": 318.0,
+      "logits/chosen": -0.8707245075150042,
+      "logits/rejected": -1.0429655187270221,
+      "mean_token_accuracy": 0.41721853613853455,
+      "rewards/chosen": 0.0,
+      "rewards/rejected": 0.0,
+      "rewards/accuracies": 0.0,
+      "rewards/margins": 0.0,
+      "logps/chosen": -367.2264404296875,
+      "logps/rejected": -205.5889892578125,
+      "epoch": 0.5,
+      "step": 1
+    },
+    {
+      "loss": 0.7004678845405579,
+      "grad_norm": 15.209257125854492,
+      "learning_rate": 5e-05,
+      "entropy": 2.204639196395874,
+      "num_tokens": 549.0,
+      "logits/chosen": -1.1041849772135417,
+      "logits/rejected": -0.9580106873443162,
+      "mean_token_accuracy": 0.5111111402511597,
+      "rewards/chosen": -0.03214416652917862,
+      "rewards/rejected": -0.017556000500917435,
+      "rewards/accuracies": 0.0,
+      "rewards/margins": -0.014588166028261185,
+      "logps/chosen": -189.3800048828125,
+      "logps/rejected": -67.84358215332031,
+      "epoch": 1.0,
+      "step": 2
+    }
+  ],
+  "loss_label_audit": {
+    "update": 2,
+    "chosen": {
+      "tokens": 90,
+      "decoded": "1.多见于体质瘦弱的女性。可有家族遗传史。病情缓慢而迁延。2.有头晕头痛，视物昏花，心悸气短，神疲乏力，失眠多梦，面色 白等症。3.血压长期低于正常值，收缩压<12kPa(90mmHg)。4.无器质性病变和营养不良的表现。\n",
+      "retained": "90mmHg"
+    },
+    "rejected": {
+      "tokens": 69,
+      "decoded": "1、症状：一般无自觉症状，但可有头晕、头痛、心悸、乏力等。2、体征：血压低于正常值，脉压差增大。3、诊断：以测得的收缩压低于140mmHg和舒张压低于95mmHg为标准。\n",
+      "retained": "140mmHg"
+    }
+  },
+  "actual_forwards": [
+    {
+      "update": 1,
+      "adapter": "default",
+      "grad_enabled": true
+    },
+    {
+      "update": 1,
+      "adapter": "ref",
+      "grad_enabled": false
+    },
+    {
+      "update": 2,
+      "adapter": "default",
+      "grad_enabled": true
+    },
+    {
+      "update": 2,
+      "adapter": "ref",
+      "grad_enabled": false
+    }
+  ],
+  "reference_tensors_unchanged": 192,
+  "parameter_check": {
+    "name": "base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight",
+    "changed_elements": 7168,
+    "total_elements": 7168,
+    "max_abs_diff": 0.00010006141383200884
+  }
+}

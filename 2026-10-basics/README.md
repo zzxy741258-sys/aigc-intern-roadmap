@@ -62,6 +62,12 @@ python src/w10_mode_ft.py --mode lora --r 16 --alpha 32 --seed 42 --bs 4 --accum
 
 原回答先续写第一人称病史，之后提到呼吸困难、脉搏细速、血压下降及“心包穿刺抽出液为血性”。模板回答直接从“1.体征”起笔，全文提到心率增快、心尖搏动减弱，但漏掉了前述呼吸困难、血压下降和血性穿刺结果，也未写出参考中的静脉压升高或心音遥远。本题的作答角色更清楚，参考要点覆盖未随之改善。本次观察独立于原三题盲评分。[两种输入与完整输出](outputs/w12_rank_blind/question1_format_comparison.json)
 
+<a id="w13-dpo"></a>
+
+### W13 · 两对样本、两步偏好训练
+
+用 2 对人工核对的领域问答试跑直接偏好优化（DPO），从 W12 秩 8 的第 200 步起点更新 2 步，并始终用同一起点作为固定参考。第 2 条训练题的同题偏好差从 0 变为 +0.299204。三道 W9 验证题按参考要点覆盖盲评，训练前领先 1 题，更新后领先 1 题，另 1 题持平。更大规模训练和评测列为扩展项。[W13 报告与复现命令](notes/w13_dpo_report.md) · [训练入口](src/w13_dpo_smoke.py) · [同题复测记录](outputs/w13_acceptance/same_pair_scores.json) · [验证题评分记录](outputs/w13_validation_blind/human_labels.jsonl)
+
 ### 历史学习记录
 
 9.26： 看完python 1-5节 学习git操作
