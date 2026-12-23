@@ -1,0 +1,118 @@
+{
+  "id": "w15-04",
+  "question": "复现脚本用 argparse.add_argument() 定义 --output，怎样让它成为必填选项？漏传以后会怎样？",
+  "ranked": [
+    {
+      "rank": 1,
+      "score": 0.713198721408844,
+      "vector_id": 520,
+      "doc_id": "python-argparse",
+      "chunk_id": "python-argparse::024-001",
+      "source_url": "https://docs.python.org/3.12/library/argparse.html#required"
+    },
+    {
+      "rank": 2,
+      "score": 0.6744192838668823,
+      "vector_id": 507,
+      "doc_id": "python-argparse",
+      "chunk_id": "python-argparse::018-002",
+      "source_url": "https://docs.python.org/3.12/library/argparse.html#action"
+    },
+    {
+      "rank": 3,
+      "score": 0.666955828666687,
+      "vector_id": 502,
+      "doc_id": "python-argparse",
+      "chunk_id": "python-argparse::014-001",
+      "source_url": "https://docs.python.org/3.12/library/argparse.html#add-help"
+    },
+    {
+      "rank": 4,
+      "score": 0.6666969060897827,
+      "vector_id": 17,
+      "doc_id": "git-rev-parse",
+      "chunk_id": "git-rev-parse::007-001",
+      "source_url": "https://git-scm.com/docs/git-rev-parse#_options_for_output"
+    },
+    {
+      "rank": 5,
+      "score": 0.6635090112686157,
+      "vector_id": 505,
+      "doc_id": "python-argparse",
+      "chunk_id": "python-argparse::017-001",
+      "source_url": "https://docs.python.org/3.12/library/argparse.html#name-or-flags"
+    }
+  ],
+  "same_hit_order_and_text_after_single_query_reload": true,
+  "original_first_score": 0.7132182121276855,
+  "single_query_first_score": 0.713198721408844,
+  "max_abs_single_query_score_difference": 0.00012999773025512695,
+  "all_five_query_reload_matches_original_exactly": true,
+  "max_abs_batch_query_score_difference": 0.0,
+  "index_and_search_process_ids": [
+    36112,
+    26632
+  ],
+  "source_manifest_line": 18,
+  "raw_html_heading_line": 1226,
+  "cleaned_document_line": 18,
+  "cleaned_section_number": 24,
+  "nodes_line": 521,
+  "passage_text_tokens": 233,
+  "query_encode": {
+    "input_ids": [
+      1,
+      38
+    ],
+    "attention_mask": [
+      1,
+      38
+    ],
+    "last_hidden_state": [
+      1,
+      38,
+      1024
+    ],
+    "first_and_last_ids": [
+      0,
+      2
+    ]
+  },
+  "single_passage_probe": {
+    "input_ids": [
+      1,
+      235
+    ],
+    "attention_mask": [
+      1,
+      235
+    ],
+    "last_hidden_state": [
+      1,
+      235,
+      1024
+    ],
+    "first_and_last_ids": [
+      0,
+      2
+    ]
+  },
+  "query_vector": {
+    "shape": [
+      1,
+      1024
+    ],
+    "l2_norm": 1.0
+  },
+  "indexed_passage_vector": {
+    "shape": [
+      1024
+    ],
+    "l2_norm": 1.0
+  },
+  "query_dot_indexed_passage": 0.7131987810134888,
+  "max_abs_reencoded_passage_difference": 0.00030069053173065186,
+  "all_five_passages_present_verbatim_in_saved_prompt": true,
+  "qwen_input_tokens": 1589,
+  "raw_answer": "在上述资料中，没有直接提到如何让 argparse 对于 `--output` 参数进行强制性要求。因此，我们无法从提供的资料中找到答案。\n\n所以，根据现有资料，答案是：\n\n当前资料不足以回答"
+}

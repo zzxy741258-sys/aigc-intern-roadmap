@@ -1,0 +1,111 @@
+{
+  "id": "w15-01",
+  "question": "在 W13 核对推送时，git merge-base --is-ancestor A B 的退出码 0 和 1 分别表示什么？",
+  "source_url": "https://git-scm.com/docs/git-merge-base#_operation_modes",
+  "rule_text": "Check if the first <commit> is an ancestor of the second <commit>, and exit with status 0 if true, or with status 1 if not.",
+  "runs": [
+    {
+      "chunk_size": 256,
+      "node_count": 1455,
+      "maximum_input_tokens": 256,
+      "inputs_over_512": 0,
+      "top_5_has_full_rule": true,
+      "first_complete_evidence": {
+        "rank": 1,
+        "score": 0.6557079553604126,
+        "vector_id": 4,
+        "chunk_id": "git-merge-base::004-002",
+        "doc_id": "git-merge-base",
+        "section": "OPERATION MODES",
+        "source_url": "https://git-scm.com/docs/git-merge-base#_operation_modes",
+        "text_tokens": 226,
+        "embedding_tokens": 228,
+        "text": "--independent \n\nInstead of printing merge bases, print a minimal subset of the supplied commits with the same ancestors. In other words, among the commits given, list those which cannot be reached from any other. This mimics the behavior of git show-branch --independent.\n\n--is-ancestor \n\nCheck if the first <commit> is an ancestor of the second <commit>, and exit with status 0 if true, or with status 1 if not. Errors are signaled by a non-zero status that is not 1.\n\n--fork-point \n\nFind the point at which a branch (or any history that leads to <commit>) forked from another branch (or any reference) <ref>. This does not just look for the common ancestor of the two commits, but also takes into account the reflog of <ref> to see if the history leading to <commit> forked from an earlier incarnation of the branch <ref> (see discussion of this mode below)."
+      },
+      "top_5_candidate_ids": [
+        "git-merge-base::004-002",
+        "git-merge-base::006-002",
+        "git-merge-base::006-003",
+        "git-merge-base::004-001",
+        "git-merge-base::002-001"
+      ],
+      "index_and_search_process_ids": [
+        32648,
+        38720
+      ]
+    },
+    {
+      "chunk_size": 512,
+      "node_count": 763,
+      "maximum_input_tokens": 512,
+      "inputs_over_512": 0,
+      "top_5_has_full_rule": true,
+      "first_complete_evidence": {
+        "rank": 3,
+        "score": 0.6288219094276428,
+        "vector_id": 3,
+        "chunk_id": "git-merge-base::004-001",
+        "doc_id": "git-merge-base",
+        "section": "OPERATION MODES",
+        "source_url": "https://git-scm.com/docs/git-merge-base#_operation_modes",
+        "text_tokens": 425,
+        "embedding_tokens": 427,
+        "text": "OPERATION MODES\n\nIn the most common special case, specifying only two commits on the command line means computing the merge base between the given two commits.\n\nMore generally, among the two commits to compute the merge base from, one is specified by the first commit argument on the command line; the other commit is a (possibly hypothetical) commit that is a merge across all the remaining commits on the command line.\n\nAs a consequence, the merge base is not necessarily contained in each of the commit arguments if more than two commits are specified. This is different from git-show-branch[1] when used with the --merge-base option.\n\n--octopus \n\nCompute the best common ancestors of all supplied commits, in preparation for an n-way merge. This mimics the behavior of git show-branch --merge-base.\n\n--independent \n\nInstead of printing merge bases, print a minimal subset of the supplied commits with the same ancestors. In other words, among the commits given, list those which cannot be reached from any other. This mimics the behavior of git show-branch --independent.\n\n--is-ancestor \n\nCheck if the first <commit> is an ancestor of the second <commit>, and exit with status 0 if true, or with status 1 if not. Errors are signaled by a non-zero status that is not 1.\n\n--fork-point \n\nFind the point at which a branch (or any history that leads to <commit>) forked from another branch (or any reference) <ref>. This does not just look for the common ancestor of the two commits, but also takes into account the reflog of <ref> to see if the history leading to <commit> forked from an earlier incarnation of the branch <ref> (see discussion of this mode below)."
+      },
+      "top_5_candidate_ids": [
+        "git-merge-base::006-001",
+        "git-merge-base::006-002",
+        "git-merge-base::004-001",
+        "git-merge-base::002-001",
+        "git-merge-base::003-001"
+      ],
+      "index_and_search_process_ids": [
+        36112,
+        20220
+      ]
+    },
+    {
+      "chunk_size": 1024,
+      "node_count": 515,
+      "maximum_input_tokens": 1024,
+      "inputs_over_512": 221,
+      "top_5_has_full_rule": true,
+      "first_complete_evidence": {
+        "rank": 2,
+        "score": 0.6288219094276428,
+        "vector_id": 3,
+        "chunk_id": "git-merge-base::004-001",
+        "doc_id": "git-merge-base",
+        "section": "OPERATION MODES",
+        "source_url": "https://git-scm.com/docs/git-merge-base#_operation_modes",
+        "text_tokens": 425,
+        "embedding_tokens": 427,
+        "text": "OPERATION MODES\n\nIn the most common special case, specifying only two commits on the command line means computing the merge base between the given two commits.\n\nMore generally, among the two commits to compute the merge base from, one is specified by the first commit argument on the command line; the other commit is a (possibly hypothetical) commit that is a merge across all the remaining commits on the command line.\n\nAs a consequence, the merge base is not necessarily contained in each of the commit arguments if more than two commits are specified. This is different from git-show-branch[1] when used with the --merge-base option.\n\n--octopus \n\nCompute the best common ancestors of all supplied commits, in preparation for an n-way merge. This mimics the behavior of git show-branch --merge-base.\n\n--independent \n\nInstead of printing merge bases, print a minimal subset of the supplied commits with the same ancestors. In other words, among the commits given, list those which cannot be reached from any other. This mimics the behavior of git show-branch --independent.\n\n--is-ancestor \n\nCheck if the first <commit> is an ancestor of the second <commit>, and exit with status 0 if true, or with status 1 if not. Errors are signaled by a non-zero status that is not 1.\n\n--fork-point \n\nFind the point at which a branch (or any history that leads to <commit>) forked from another branch (or any reference) <ref>. This does not just look for the common ancestor of the two commits, but also takes into account the reflog of <ref> to see if the history leading to <commit> forked from an earlier incarnation of the branch <ref> (see discussion of this mode below)."
+      },
+      "top_5_candidate_ids": [
+        "git-merge-base::006-001",
+        "git-merge-base::004-001",
+        "git-merge-base::002-001",
+        "git-merge-base::003-001",
+        "git-merge::013-002"
+      ],
+      "index_and_search_process_ids": [
+        19908,
+        11540
+      ]
+    }
+  ],
+  "common_settings": {
+    "model_path": "outputs/w15_chunk_comparison/models/bge-m3",
+    "embedding_dtype": "torch.float16",
+    "embedding": "bge-m3",
+    "input_format": {
+      "passage": "",
+      "query": "",
+      "pooling": "cls"
+    },
+    "cleaned_sha256": "ca7d9e5f3ca8b2939472968d872001b27ca7313b9338215eebb4675249de004f",
+    "distance": "cosine via normalized inner product"
+  },
+  "model_revision": "5617a9f61b028005a4858fdac845db406aefb181"
+}

@@ -9,3 +9,7 @@
 - [秩 8 模型卡](2026-10-basics/outputs/w12_lora_r8/final/README.md) · [秩 16 模型卡](2026-10-basics/outputs/w12_lora_r16/final/README.md)
 
 第 13 周（W13）用 2 对人工核对的问答做了 2 步直接偏好优化（DPO）。一条训练题的同题偏好差上升，三道验证题的回答覆盖则各领先一题、持平一题。[W13 摘要与复现入口](2026-10-basics/README.md#w13-dpo) · [实验报告](2026-10-basics/notes/w13_dpo_report.md)
+
+## W15 · 技术文档检索与问答
+
+用 30 篇 Git 和 Python 官方文档搭建本地检索问答，对比 256、512、1024 三种词元块长，并用五道固定题核对证据是否足够。全量检查了 2,733 个片段的来源和向量编号。在固定的 512 档中，`w15-04` 的首条命中已包含答案，提示词也带上了原文，模型仍误报资料不足。 [W15 实验说明与复现命令](2026-10-basics/w15-retrieval-demo/README.md) · [全量验收](2026-10-basics/outputs/w15_acceptance/audit.json)

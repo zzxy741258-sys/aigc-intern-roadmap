@@ -1,0 +1,45 @@
+{
+  "sources": 30,
+  "cleaned_sha256": "ca7d9e5f3ca8b2939472968d872001b27ca7313b9338215eebb4675249de004f",
+  "indexes": [
+    {
+      "chunk_size": 256,
+      "nodes": 1455,
+      "vectors": 1455,
+      "dimensions": 1024,
+      "documents": 30,
+      "source_fields_missing": 0,
+      "source_location_mismatches": 0,
+      "id_anomalies": 0,
+      "max_abs_unit_norm_error": 1.1920928955078125e-07,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "chunk_size": 512,
+      "nodes": 763,
+      "vectors": 763,
+      "dimensions": 1024,
+      "documents": 30,
+      "source_fields_missing": 0,
+      "source_location_mismatches": 0,
+      "id_anomalies": 0,
+      "max_abs_unit_norm_error": 1.1920928955078125e-07,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "chunk_size": 1024,
+      "nodes": 515,
+      "vectors": 515,
+      "dimensions": 1024,
+      "documents": 30,
+      "source_fields_missing": 0,
+      "source_location_mismatches": 0,
+      "id_anomalies": 0,
+      "max_abs_unit_norm_error": 1.1920928955078125e-07,
+      "passed": true,
+      "issues": []
+    }
+  ]
+}

@@ -31,3 +31,17 @@ Thumbs.db
 **/checkpoint-*/
 **/tokenizer.json
 **/*_pool.json
+
+# W15 可由来源清单和脚本生成的本地产物
+/2026-10-basics/outputs/w15_offline_512/sample/
+/2026-10-basics/outputs/w15_offline_512/corpus/*
+!/2026-10-basics/outputs/w15_offline_512/corpus/sources.jsonl
+/2026-10-basics/outputs/w15_chunk_comparison/tokens_*/
+/2026-10-basics/outputs/w15_qa_baseline/*
+!/2026-10-basics/outputs/w15_qa_baseline/evidence_review.jsonl
+/2026-10-basics/outputs/w15_acceptance/reload_512/
+/2026-10-basics/outputs/w15_repro/
+/2026-10-basics/outputs/w15_generation_smoke.jsonl
+/2026-10-basics/outputs/w15_generation_format_v2.jsonl
+/2026-10-basics/w15-retrieval-demo/index.json
+/2026-10-basics/w15-retrieval-demo/retrievals*.jsonl

@@ -68,6 +68,12 @@ python src/w10_mode_ft.py --mode lora --r 16 --alpha 32 --seed 42 --bs 4 --accum
 
 用 2 对人工核对的领域问答试跑直接偏好优化（DPO），从 W12 秩 8 的第 200 步起点更新 2 步，并始终用同一起点作为固定参考。第 2 条训练题的同题偏好差从 0 变为 +0.299204。三道 W9 验证题按参考要点覆盖盲评，训练前领先 1 题，更新后领先 1 题，另 1 题持平。更大规模训练和评测列为扩展项。[W13 报告与复现命令](notes/w13_dpo_report.md) · [训练入口](src/w13_dpo_smoke.py) · [同题复测记录](outputs/w13_acceptance/same_pair_scores.json) · [验证题评分记录](outputs/w13_validation_blind/human_labels.jsonl)
 
+<a id="w15-retrieval"></a>
+
+## W15 · 技术文档检索与问答
+
+从 15 篇 Git 手册和 15 篇 Python 3.12 标准库文档抓取正文，按章节切块，用 BGE-M3 编码并写入 FAISS 向量索引。256、512、1024 三档分别有 1,455、763、515 个片段，来源和编号检查均为 0 条异常。五题证据的覆盖分类在三档一致。固定 512 档和本地 Qwen 后，`w15-04` 的第 1 条包含设为必填的通用规则，实际回答却称资料不足。 [实验说明与复现命令](w15-retrieval-demo/README.md) · [五题证据和回答](outputs/w15_qa_baseline/evidence_review.jsonl) · [全量验收](outputs/w15_acceptance/audit.json)
+
 ### 历史学习记录
 
 9.26： 看完python 1-5节 学习git操作
