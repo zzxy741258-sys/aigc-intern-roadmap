@@ -1,1 +1,4 @@
 2026-10-basics/outputs/w13_preference.jsonl text eol=lf
+2026-10-basics/outputs/w16_eval/** -text whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
+2026-10-basics/w15-retrieval-demo/w15_generate.py text eol=lf
+2026-10-basics/w15-retrieval-demo/w15_retrieve.py text eol=lf

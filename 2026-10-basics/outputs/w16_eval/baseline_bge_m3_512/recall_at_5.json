@@ -1,0 +1,54 @@
+{
+  "dataset": "outputs/w16_eval/w16_eval_100.jsonl",
+  "data_sha256": "2be490ac9e16c6a9dd873e3b27e8a41a4e167ee23780598956ff5aac7d886746",
+  "index_dir": "outputs/w15_chunk_comparison/tokens_512",
+  "index_sha256": "8337040d1a20266d2fd4d0207fe401169a7f1d82fbf1f5ca3de26252dca33aff",
+  "nodes_sha256": "7fc5d9a8e590184734140ee56bef18e074d4e7345db2ef638124781880a82107",
+  "embedding": "bge-m3",
+  "chunk_size": 512,
+  "retrieval_dir": "outputs/w16_eval/baseline_bge_m3_512/hits_top20",
+  "candidate_count_per_question": 20,
+  "retrievals": 100,
+  "scored_top_k": 5,
+  "overall": {
+    "questions": 67,
+    "covered_evidence": 63,
+    "gold_evidence": 100,
+    "macro_recall_at_5": 0.664179104477612,
+    "micro_recall_at_5": 0.63,
+    "complete_questions": 42,
+    "partial_questions": 5,
+    "zero_recall_questions": 20
+  },
+  "by_type": {
+    "single_fact": {
+      "questions": 34,
+      "covered_evidence": 26,
+      "gold_evidence": 34,
+      "macro_recall_at_5": 0.7647058823529411,
+      "micro_recall_at_5": 0.7647058823529411,
+      "complete_questions": 26,
+      "partial_questions": 0,
+      "zero_recall_questions": 8
+    },
+    "cross_paragraph": {
+      "questions": 33,
+      "covered_evidence": 37,
+      "gold_evidence": 66,
+      "macro_recall_at_5": 0.5606060606060606,
+      "micro_recall_at_5": 0.5606060606060606,
+      "complete_questions": 16,
+      "partial_questions": 5,
+      "zero_recall_questions": 12
+    }
+  },
+  "evidence_by_coverage": {
+    "intact": 63,
+    "split": 0,
+    "missing": 37
+  },
+  "unanswerable": {
+    "questions": 33,
+    "recall_at_5": null
+  }
+}

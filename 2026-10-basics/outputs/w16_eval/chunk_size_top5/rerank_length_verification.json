@@ -1,0 +1,45 @@
+{
+  "verified_512_pairs": 2000,
+  "changed_lengths": 0,
+  "changed_ranks": 0,
+  "max_score_difference": 0.0,
+  "same_512_recall": true,
+  "reranker_model_limit": 8192,
+  "old_limit": 1024,
+  "shared_limit": 2048,
+  "reranker_settings": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "model_path": "models/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "torch": "2.14.0+cu126",
+    "transformers": "5.21.0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "inference_dtype": "torch.float16",
+    "batch_size": 8,
+    "ranking": "raw relevance logit descending, original FAISS rank ascending for ties"
+  },
+  "generation_context_limit": 32768,
+  "generation_tokenizer_limit": 131072,
+  "generation_position_limit": 32768,
+  "pair_lengths": {
+    "256": {
+      "batches_max_length": 2048,
+      "longest": 320,
+      "pairs_over_old_1024": 0,
+      "truncated": 0
+    },
+    "512": {
+      "batches_max_length": 2048,
+      "longest": 576,
+      "pairs_over_old_1024": 0,
+      "truncated": 0
+    },
+    "1024": {
+      "batches_max_length": 2048,
+      "longest": 1088,
+      "pairs_over_old_1024": 590,
+      "truncated": 0
+    }
+  }
+}

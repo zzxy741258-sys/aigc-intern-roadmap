@@ -1,0 +1,1841 @@
+{
+  "pilot_preserved": 12,
+  "pilot_sha256": "6a253216c93314f6ab5f6110c17e1ed897dc31f249c4679349e62efaf51f470c",
+  "regression_items": 5,
+  "regression_sha256": "e903fb012b12a64d026a9f7be0315bcddbcc97571d81c5b3a34c0ce26b76affb",
+  "question_duplicates_or_w15_overlap": 0,
+  "data_path": "outputs/w16_eval/w16_eval_100.jsonl",
+  "data_sha256": "2be490ac9e16c6a9dd873e3b27e8a41a4e167ee23780598956ff5aac7d886746",
+  "documents": 30,
+  "sections": 393,
+  "cleaned_sha256": "ca7d9e5f3ca8b2939472968d872001b27ca7313b9338215eebb4675249de004f",
+  "items": 100,
+  "type_counts": {
+    "single_fact": 34,
+    "cross_paragraph": 33,
+    "unanswerable": 33
+  },
+  "cross_cases_isolation_reviewed": 33,
+  "individual_cross_evidence_checks": 66,
+  "gold_spans": 100,
+  "raw_documents_reparsed": [
+    "git-add",
+    "git-branch",
+    "git-commit",
+    "git-diff",
+    "git-fetch",
+    "git-log",
+    "git-merge",
+    "git-merge-base",
+    "git-push",
+    "git-rebase",
+    "git-restore",
+    "git-rev-parse",
+    "git-status",
+    "git-switch",
+    "git-worktree",
+    "python-argparse",
+    "python-contextlib",
+    "python-csv",
+    "python-fnmatch",
+    "python-glob",
+    "python-hashlib",
+    "python-io",
+    "python-json",
+    "python-pathlib",
+    "python-shlex",
+    "python-shutil",
+    "python-subprocess",
+    "python-tempfile",
+    "python-textwrap",
+    "python-venv"
+  ],
+  "chunk_coverage": {
+    "256": {
+      "intact": 99,
+      "split": 1,
+      "missing": 0,
+      "split_details": {
+        "w16-071-e2": [
+          "python-textwrap::001-005",
+          "python-textwrap::001-006"
+        ]
+      },
+      "missing_details": {},
+      "cross_questions_no_single_chunk_with_all_evidence": [
+        "w16-005",
+        "w16-006",
+        "w16-007",
+        "w16-008",
+        "w16-043",
+        "w16-046",
+        "w16-047",
+        "w16-048",
+        "w16-049",
+        "w16-050",
+        "w16-051",
+        "w16-052",
+        "w16-054",
+        "w16-058",
+        "w16-059",
+        "w16-060",
+        "w16-062",
+        "w16-063",
+        "w16-065",
+        "w16-066",
+        "w16-067",
+        "w16-069",
+        "w16-071"
+      ]
+    },
+    "512": {
+      "intact": 100,
+      "split": 0,
+      "missing": 0,
+      "split_details": {},
+      "missing_details": {},
+      "cross_questions_no_single_chunk_with_all_evidence": [
+        "w16-005",
+        "w16-006",
+        "w16-007",
+        "w16-008",
+        "w16-047",
+        "w16-048",
+        "w16-049",
+        "w16-050",
+        "w16-051",
+        "w16-052",
+        "w16-058",
+        "w16-059",
+        "w16-060",
+        "w16-063",
+        "w16-066",
+        "w16-071"
+      ]
+    },
+    "1024": {
+      "intact": 100,
+      "split": 0,
+      "missing": 0,
+      "split_details": {},
+      "missing_details": {},
+      "cross_questions_no_single_chunk_with_all_evidence": [
+        "w16-005",
+        "w16-006",
+        "w16-007",
+        "w16-008",
+        "w16-047",
+        "w16-049",
+        "w16-050",
+        "w16-051",
+        "w16-058",
+        "w16-059",
+        "w16-060",
+        "w16-063",
+        "w16-066"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "w16-001",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-diff",
+          "source_url": "https://git-scm.com/docs/git-diff#_description",
+          "paragraphs": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-002",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-log",
+          "source_url": "https://git-scm.com/docs/git-log#_commit_limiting",
+          "paragraphs": [
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-003",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-csv",
+          "source_url": "https://docs.python.org/3.12/library/csv.html#module-contents",
+          "paragraphs": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-004",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-tempfile",
+          "source_url": "https://docs.python.org/3.12/library/tempfile.html#module-tempfile",
+          "paragraphs": [
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-005",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-fetch",
+          "source_url": "https://git-scm.com/docs/git-fetch#_options",
+          "paragraphs": [
+            70,
+            71
+          ]
+        },
+        {
+          "doc_id": "git-branch",
+          "source_url": "https://git-scm.com/docs/git-branch#_options",
+          "paragraphs": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-006",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-switch",
+          "source_url": "https://git-scm.com/docs/git-switch#_options",
+          "paragraphs": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "doc_id": "git-push",
+          "source_url": "https://git-scm.com/docs/git-push#OPTIONS",
+          "paragraphs": [
+            97,
+            98
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-007",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-subprocess",
+          "source_url": "https://docs.python.org/3.12/library/subprocess.html#using-the-subprocess-module",
+          "paragraphs": [
+            26,
+            27
+          ]
+        },
+        {
+          "doc_id": "python-subprocess",
+          "source_url": "https://docs.python.org/3.12/library/subprocess.html#using-the-subprocess-module",
+          "paragraphs": [
+            8
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-008",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-pathlib",
+          "source_url": "https://docs.python.org/3.12/library/pathlib.html#creating-files-and-directories",
+          "paragraphs": [
+            7
+          ]
+        },
+        {
+          "doc_id": "python-shutil",
+          "source_url": "https://docs.python.org/3.12/library/shutil.html#directory-and-files-operations",
+          "paragraphs": [
+            40
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-009",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "TaskGroup"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "python-contextlib",
+          "source_url": "https://docs.python.org/3.12/library/contextlib.html#utilities",
+          "paragraphs": [
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-010",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "workflow_dispatch"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "git-push",
+          "source_url": "https://git-scm.com/docs/git-push#OPTIONS",
+          "paragraphs": [
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-011",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-pathlib",
+          "source_url": "https://docs.python.org/3.12/library/pathlib.html#reading-and-writing-files",
+          "paragraphs": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-012",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "git-status",
+          "source_url": "https://git-scm.com/docs/git-status#_options",
+          "paragraphs": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-013",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-rev-parse",
+          "source_url": "https://git-scm.com/docs/git-rev-parse#_options_for_files",
+          "paragraphs": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-014",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-status",
+          "source_url": "https://git-scm.com/docs/git-status#_short_format",
+          "paragraphs": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-015",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-add",
+          "source_url": "https://git-scm.com/docs/git-add#_options",
+          "paragraphs": [
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-016",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-commit",
+          "source_url": "https://git-scm.com/docs/git-commit#_options",
+          "paragraphs": [
+            89
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-017",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-branch",
+          "source_url": "https://git-scm.com/docs/git-branch#_options",
+          "paragraphs": [
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-018",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-switch",
+          "source_url": "https://git-scm.com/docs/git-switch#_options",
+          "paragraphs": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-019",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-restore",
+          "source_url": "https://git-scm.com/docs/git-restore#_description",
+          "paragraphs": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-020",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-merge",
+          "source_url": "https://git-scm.com/docs/git-merge#_options",
+          "paragraphs": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-021",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-rebase",
+          "source_url": "https://git-scm.com/docs/git-rebase#_mode_options",
+          "paragraphs": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-022",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-fetch",
+          "source_url": "https://git-scm.com/docs/git-fetch#_options",
+          "paragraphs": [
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-023",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-push",
+          "source_url": "https://git-scm.com/docs/git-push#OPTIONS",
+          "paragraphs": [
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-024",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-worktree",
+          "source_url": "https://git-scm.com/docs/git-worktree#_commands",
+          "paragraphs": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-025",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-diff",
+          "source_url": "https://git-scm.com/docs/git-diff#_options",
+          "paragraphs": [
+            82
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-026",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-log",
+          "source_url": "https://git-scm.com/docs/git-log#_commit_formatting",
+          "paragraphs": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-027",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "git-merge-base",
+          "source_url": "https://git-scm.com/docs/git-merge-base#_operation_modes",
+          "paragraphs": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-028",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-json",
+          "source_url": "https://docs.python.org/3.12/library/json.html#encoders-and-decoders",
+          "paragraphs": [
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-029",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-pathlib",
+          "source_url": "https://docs.python.org/3.12/library/pathlib.html#methods-and-properties",
+          "paragraphs": [
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-030",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-argparse",
+          "source_url": "https://docs.python.org/3.12/library/argparse.html#action",
+          "paragraphs": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-031",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-subprocess",
+          "source_url": "https://docs.python.org/3.12/library/subprocess.html#using-the-subprocess-module",
+          "paragraphs": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-032",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-tempfile",
+          "source_url": "https://docs.python.org/3.12/library/tempfile.html#module-tempfile",
+          "paragraphs": [
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-033",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-shlex",
+          "source_url": "https://docs.python.org/3.12/library/shlex.html#module-shlex",
+          "paragraphs": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-034",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-shutil",
+          "source_url": "https://docs.python.org/3.12/library/shutil.html#directory-and-files-operations",
+          "paragraphs": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-035",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-glob",
+          "source_url": "https://docs.python.org/3.12/library/glob.html#module-glob",
+          "paragraphs": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-036",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-fnmatch",
+          "source_url": "https://docs.python.org/3.12/library/fnmatch.html#module-fnmatch",
+          "paragraphs": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-037",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-csv",
+          "source_url": "https://docs.python.org/3.12/library/csv.html#module-contents",
+          "paragraphs": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-038",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-hashlib",
+          "source_url": "https://docs.python.org/3.12/library/hashlib.html#hash-objects",
+          "paragraphs": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-039",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-io",
+          "source_url": "https://docs.python.org/3.12/library/io.html#id1",
+          "paragraphs": [
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-040",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-venv",
+          "source_url": "https://docs.python.org/3.12/library/venv.html#creating-virtual-environments",
+          "paragraphs": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-041",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-contextlib",
+          "source_url": "https://docs.python.org/3.12/library/contextlib.html#utilities",
+          "paragraphs": [
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-042",
+      "type": "single_fact",
+      "gold_locations": [
+        {
+          "doc_id": "python-textwrap",
+          "source_url": "https://docs.python.org/3.12/library/textwrap.html#module-textwrap",
+          "paragraphs": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-043",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-rev-parse",
+          "source_url": "https://git-scm.com/docs/git-rev-parse#_options_for_output",
+          "paragraphs": [
+            7,
+            8
+          ]
+        },
+        {
+          "doc_id": "git-rev-parse",
+          "source_url": "https://git-scm.com/docs/git-rev-parse#_options_for_output",
+          "paragraphs": [
+            9
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-044",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-log",
+          "source_url": "https://git-scm.com/docs/git-log#_commit_limiting",
+          "paragraphs": [
+            15,
+            16
+          ]
+        },
+        {
+          "doc_id": "git-log",
+          "source_url": "https://git-scm.com/docs/git-log#_commit_limiting",
+          "paragraphs": [
+            22
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-045",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-status",
+          "source_url": "https://git-scm.com/docs/git-status#_porcelain_format_version_1",
+          "paragraphs": [
+            2
+          ]
+        },
+        {
+          "doc_id": "git-status",
+          "source_url": "https://git-scm.com/docs/git-status#_porcelain_format_version_1",
+          "paragraphs": [
+            3
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-046",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-diff",
+          "source_url": "https://git-scm.com/docs/git-diff#_options",
+          "paragraphs": [
+            236
+          ]
+        },
+        {
+          "doc_id": "git-diff",
+          "source_url": "https://git-scm.com/docs/git-diff#_options",
+          "paragraphs": [
+            237,
+            238
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-047",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-diff",
+          "source_url": "https://git-scm.com/docs/git-diff#_options",
+          "paragraphs": [
+            145,
+            146
+          ]
+        },
+        {
+          "doc_id": "git-add",
+          "source_url": "https://git-scm.com/docs/git-add#_options",
+          "paragraphs": [
+            55,
+            56
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-048",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-commit",
+          "source_url": "https://git-scm.com/docs/git-commit#_options",
+          "paragraphs": [
+            87
+          ]
+        },
+        {
+          "doc_id": "git-commit",
+          "source_url": "https://git-scm.com/docs/git-commit#_options",
+          "paragraphs": [
+            100,
+            101
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-049",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-branch",
+          "source_url": "https://git-scm.com/docs/git-branch#_description",
+          "paragraphs": [
+            8
+          ]
+        },
+        {
+          "doc_id": "git-push",
+          "source_url": "https://git-scm.com/docs/git-push#OPTIONS",
+          "paragraphs": [
+            33,
+            34
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-050",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-switch",
+          "source_url": "https://git-scm.com/docs/git-switch#_options",
+          "paragraphs": [
+            23,
+            24
+          ]
+        },
+        {
+          "doc_id": "git-status",
+          "source_url": "https://git-scm.com/docs/git-status#_options",
+          "paragraphs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-051",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-restore",
+          "source_url": "https://git-scm.com/docs/git-restore#_options",
+          "paragraphs": [
+            2,
+            3
+          ]
+        },
+        {
+          "doc_id": "git-restore",
+          "source_url": "https://git-scm.com/docs/git-restore#_description",
+          "paragraphs": [
+            2
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-052",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-merge",
+          "source_url": "https://git-scm.com/docs/git-merge#_options",
+          "paragraphs": [
+            90,
+            91
+          ]
+        },
+        {
+          "doc_id": "git-merge",
+          "source_url": "https://git-scm.com/docs/git-merge#_options",
+          "paragraphs": [
+            94,
+            95
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-053",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-rebase",
+          "source_url": "https://git-scm.com/docs/git-rebase#_mode_options",
+          "paragraphs": [
+            2,
+            3
+          ]
+        },
+        {
+          "doc_id": "git-rebase",
+          "source_url": "https://git-scm.com/docs/git-rebase#_mode_options",
+          "paragraphs": [
+            4,
+            5
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-054",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-fetch",
+          "source_url": "https://git-scm.com/docs/git-fetch#_options",
+          "paragraphs": [
+            9,
+            10
+          ]
+        },
+        {
+          "doc_id": "git-fetch",
+          "source_url": "https://git-scm.com/docs/git-fetch#_options",
+          "paragraphs": [
+            17,
+            18
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-055",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-push",
+          "source_url": "https://git-scm.com/docs/git-push#OPTIONS",
+          "paragraphs": [
+            28,
+            29
+          ]
+        },
+        {
+          "doc_id": "git-push",
+          "source_url": "https://git-scm.com/docs/git-push#OPTIONS",
+          "paragraphs": [
+            30,
+            31
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-056",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "git-worktree",
+          "source_url": "https://git-scm.com/docs/git-worktree#_options",
+          "paragraphs": [
+            33,
+            34
+          ]
+        },
+        {
+          "doc_id": "git-worktree",
+          "source_url": "https://git-scm.com/docs/git-worktree#_options",
+          "paragraphs": [
+            35,
+            36
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-057",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-json",
+          "source_url": "https://docs.python.org/3.12/library/json.html#encoders-and-decoders",
+          "paragraphs": [
+            42
+          ]
+        },
+        {
+          "doc_id": "python-json",
+          "source_url": "https://docs.python.org/3.12/library/json.html#encoders-and-decoders",
+          "paragraphs": [
+            44
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-058",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-pathlib",
+          "source_url": "https://docs.python.org/3.12/library/pathlib.html#expanding-and-resolving-paths",
+          "paragraphs": [
+            15,
+            16
+          ]
+        },
+        {
+          "doc_id": "python-pathlib",
+          "source_url": "https://docs.python.org/3.12/library/pathlib.html#querying-file-type-and-status",
+          "paragraphs": [
+            14,
+            15
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-059",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-argparse",
+          "source_url": "https://docs.python.org/3.12/library/argparse.html#choices",
+          "paragraphs": [
+            3
+          ]
+        },
+        {
+          "doc_id": "python-argparse",
+          "source_url": "https://docs.python.org/3.12/library/argparse.html#default",
+          "paragraphs": [
+            5
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-060",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-subprocess",
+          "source_url": "https://docs.python.org/3.12/library/subprocess.html#using-the-subprocess-module",
+          "paragraphs": [
+            5
+          ]
+        },
+        {
+          "doc_id": "python-subprocess",
+          "source_url": "https://docs.python.org/3.12/library/subprocess.html#using-the-subprocess-module",
+          "paragraphs": [
+            28
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-061",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-tempfile",
+          "source_url": "https://docs.python.org/3.12/library/tempfile.html#module-tempfile",
+          "paragraphs": [
+            35
+          ]
+        },
+        {
+          "doc_id": "python-tempfile",
+          "source_url": "https://docs.python.org/3.12/library/tempfile.html#module-tempfile",
+          "paragraphs": [
+            37
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-062",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-shlex",
+          "source_url": "https://docs.python.org/3.12/library/shlex.html#module-shlex",
+          "paragraphs": [
+            4,
+            5
+          ]
+        },
+        {
+          "doc_id": "python-shlex",
+          "source_url": "https://docs.python.org/3.12/library/shlex.html#module-shlex",
+          "paragraphs": [
+            7,
+            8
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-063",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-shutil",
+          "source_url": "https://docs.python.org/3.12/library/shutil.html#directory-and-files-operations",
+          "paragraphs": [
+            57
+          ]
+        },
+        {
+          "doc_id": "python-shutil",
+          "source_url": "https://docs.python.org/3.12/library/shutil.html#directory-and-files-operations",
+          "paragraphs": [
+            48
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-064",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-glob",
+          "source_url": "https://docs.python.org/3.12/library/glob.html#module-glob",
+          "paragraphs": [
+            9
+          ]
+        },
+        {
+          "doc_id": "python-glob",
+          "source_url": "https://docs.python.org/3.12/library/glob.html#module-glob",
+          "paragraphs": [
+            12
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-065",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-fnmatch",
+          "source_url": "https://docs.python.org/3.12/library/fnmatch.html#module-fnmatch",
+          "paragraphs": [
+            34,
+            35
+          ]
+        },
+        {
+          "doc_id": "python-fnmatch",
+          "source_url": "https://docs.python.org/3.12/library/fnmatch.html#module-fnmatch",
+          "paragraphs": [
+            36,
+            37
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-066",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-csv",
+          "source_url": "https://docs.python.org/3.12/library/csv.html#writer-objects",
+          "paragraphs": [
+            11,
+            12
+          ]
+        },
+        {
+          "doc_id": "python-csv",
+          "source_url": "https://docs.python.org/3.12/library/csv.html#module-contents",
+          "paragraphs": [
+            8
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-067",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-hashlib",
+          "source_url": "https://docs.python.org/3.12/library/hashlib.html#hash-objects",
+          "paragraphs": [
+            18
+          ]
+        },
+        {
+          "doc_id": "python-hashlib",
+          "source_url": "https://docs.python.org/3.12/library/hashlib.html#hash-objects",
+          "paragraphs": [
+            12
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-068",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-io",
+          "source_url": "https://docs.python.org/3.12/library/io.html#id1",
+          "paragraphs": [
+            38
+          ]
+        },
+        {
+          "doc_id": "python-io",
+          "source_url": "https://docs.python.org/3.12/library/io.html#id1",
+          "paragraphs": [
+            39
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-069",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-venv",
+          "source_url": "https://docs.python.org/3.12/library/venv.html#api",
+          "paragraphs": [
+            5
+          ]
+        },
+        {
+          "doc_id": "python-venv",
+          "source_url": "https://docs.python.org/3.12/library/venv.html#api",
+          "paragraphs": [
+            10
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-070",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-contextlib",
+          "source_url": "https://docs.python.org/3.12/library/contextlib.html#utilities",
+          "paragraphs": [
+            152,
+            153,
+            154
+          ]
+        },
+        {
+          "doc_id": "python-contextlib",
+          "source_url": "https://docs.python.org/3.12/library/contextlib.html#utilities",
+          "paragraphs": [
+            156,
+            157
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-071",
+      "type": "cross_paragraph",
+      "gold_locations": [
+        {
+          "doc_id": "python-textwrap",
+          "source_url": "https://docs.python.org/3.12/library/textwrap.html#module-textwrap",
+          "paragraphs": [
+            8,
+            9
+          ]
+        },
+        {
+          "doc_id": "python-textwrap",
+          "source_url": "https://docs.python.org/3.12/library/textwrap.html#module-textwrap",
+          "paragraphs": [
+            24,
+            25,
+            26,
+            27
+          ]
+        }
+      ],
+      "isolated_evidence_items": 2
+    },
+    {
+      "id": "w16-072",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "git-merge",
+          "source_url": "https://git-scm.com/docs/git-merge#_options",
+          "paragraphs": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-073",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "git-push",
+          "source_url": "https://git-scm.com/docs/git-push#OPTIONS",
+          "paragraphs": [
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-074",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "gc.reflogExpireUnreachable",
+        "reflog expire"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "git-branch",
+          "source_url": "https://git-scm.com/docs/git-branch#_options",
+          "paragraphs": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-075",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "--ignore-revs-file"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "git-log",
+          "source_url": "https://git-scm.com/docs/git-log#_commit_limiting",
+          "paragraphs": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-076",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "sparse-checkout reapply"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "git-restore",
+          "source_url": "https://git-scm.com/docs/git-restore#_options",
+          "paragraphs": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-077",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "git-push",
+          "source_url": "https://git-scm.com/docs/git-push#OPTIONS",
+          "paragraphs": [
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-078",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "absorbgitdirs"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "git-fetch",
+          "source_url": "https://git-scm.com/docs/git-fetch#_options",
+          "paragraphs": [
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-079",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "stash push --staged"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "git-merge",
+          "source_url": "https://git-scm.com/docs/git-merge#_configuration",
+          "paragraphs": [
+            44
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-080",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "git-push",
+          "source_url": "https://git-scm.com/docs/git-push#UPSTREAM-BRANCHES",
+          "paragraphs": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-081",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "git-log",
+          "source_url": "https://git-scm.com/docs/git-log#_commit_limiting",
+          "paragraphs": [
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-082",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "git-worktree",
+          "source_url": "https://git-scm.com/docs/git-worktree#_options",
+          "paragraphs": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-083",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-venv",
+          "source_url": "https://docs.python.org/3.12/library/venv.html#creating-virtual-environments",
+          "paragraphs": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-084",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "additionalProperties"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "python-json",
+          "source_url": "https://docs.python.org/3.12/library/json.html#encoders-and-decoders",
+          "paragraphs": [
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-085",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "Path.copy("
+      ],
+      "related_locations": [
+        {
+          "doc_id": "python-shutil",
+          "source_url": "https://docs.python.org/3.12/library/shutil.html#directory-and-files-operations",
+          "paragraphs": [
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-086",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "suggest_on_error"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "python-argparse",
+          "source_url": "https://docs.python.org/3.12/library/argparse.html#choices",
+          "paragraphs": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-087",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-subprocess",
+          "source_url": "https://docs.python.org/3.12/library/subprocess.html#using-the-subprocess-module",
+          "paragraphs": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-088",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "cpu_affinity"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "python-subprocess",
+          "source_url": "https://docs.python.org/3.12/library/subprocess.html#popen-objects",
+          "paragraphs": [
+            44
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-089",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-tempfile",
+          "source_url": "https://docs.python.org/3.12/library/tempfile.html#module-tempfile",
+          "paragraphs": [
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-090",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-shlex",
+          "source_url": "https://docs.python.org/3.12/library/shlex.html#module-shlex",
+          "paragraphs": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-091",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-pathlib",
+          "source_url": "https://docs.python.org/3.12/library/pathlib.html#creating-files-and-directories",
+          "paragraphs": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-092",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-glob",
+          "source_url": "https://docs.python.org/3.12/library/glob.html#module-glob",
+          "paragraphs": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-093",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-fnmatch",
+          "source_url": "https://docs.python.org/3.12/library/fnmatch.html#module-fnmatch",
+          "paragraphs": [
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-094",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "dtype_backend"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "python-csv",
+          "source_url": "https://docs.python.org/3.12/library/csv.html#module-contents",
+          "paragraphs": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-095",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-hashlib",
+          "source_url": "https://docs.python.org/3.12/library/hashlib.html#attributes",
+          "paragraphs": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-096",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-io",
+          "source_url": "https://docs.python.org/3.12/library/io.html#id1",
+          "paragraphs": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-097",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-venv",
+          "source_url": "https://docs.python.org/3.12/library/venv.html#creating-virtual-environments",
+          "paragraphs": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-098",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "pytest.raises"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "python-contextlib",
+          "source_url": "https://docs.python.org/3.12/library/contextlib.html#utilities",
+          "paragraphs": [
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-099",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [],
+      "related_locations": [
+        {
+          "doc_id": "python-textwrap",
+          "source_url": "https://docs.python.org/3.12/library/textwrap.html#module-textwrap",
+          "paragraphs": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16-100",
+      "type": "unanswerable",
+      "gold_locations": [],
+      "absent_literal_probes": [
+        "RotatingFileHandler"
+      ],
+      "related_locations": [
+        {
+          "doc_id": "python-io",
+          "source_url": "https://docs.python.org/3.12/library/io.html#id1",
+          "paragraphs": [
+            39
+          ]
+        }
+      ]
+    }
+  ]
+}

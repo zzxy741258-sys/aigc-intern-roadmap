@@ -1,0 +1,69 @@
+{
+  "questions": 100,
+  "answerable": 67,
+  "unanswerable": 33,
+  "strict_failures": 76,
+  "strict_failures_answerable": 62,
+  "questions_by_flag": {
+    "gold_complete_but_generation_failed": 46,
+    "candidate_pool_missing_gold": 12,
+    "valid_citation_unsupported": 13,
+    "answerable_pure_refusal": 11,
+    "unannotated_equivalent_evidence": 8,
+    "rerank_top5_lost_gold": 5,
+    "unanswerable_not_correctly_refused": 14,
+    "invalid_citation_id": 3
+  },
+  "audited_prompt_records": 100,
+  "prompt_transfer_errors": 0,
+  "candidate_pool_missing_evidence_items": 19,
+  "rerank_top5_lost_evidence_items": 6,
+  "questions_with_both_retrieval_gaps": 1,
+  "alternatively_supported_evidence_items": 8,
+  "semantic_review_status": {
+    "clue_only": 3,
+    "partial": 6,
+    "full": 2,
+    "no_verified_alternative": 5
+  },
+  "invalid_citation_references": 3,
+  "valid_unsupported_citation_references": 19,
+  "answerable_refusals_with_complete_gold": 10,
+  "no_citation": 84,
+  "verified_ranked_candidate_pairs": 2000,
+  "prompt_context_limit": 32768,
+  "models": {
+    "embedding": {
+      "path": "outputs/w15_chunk_comparison/models/bge-m3",
+      "local_revision": "5617a9f61b028005a4858fdac845db406aefb181"
+    },
+    "reranker": {
+      "path": "models/bge-reranker-v2-m3",
+      "local_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "generator": {
+      "path": "models/qwen2.5-0.5b-instruct",
+      "local_revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+    }
+  },
+  "initial_recall_at_20": {
+    "questions": 67,
+    "covered_evidence": 81,
+    "gold_evidence": 100,
+    "macro_recall_at_20": 0.835820895522388,
+    "micro_recall_at_20": 0.81,
+    "complete_questions": 55,
+    "partial_questions": 2,
+    "zero_recall_questions": 10
+  },
+  "reranked_recall_at_5": {
+    "questions": 67,
+    "covered_evidence": 75,
+    "gold_evidence": 100,
+    "macro_recall_at_5": 0.7835820895522388,
+    "micro_recall_at_5": 0.75,
+    "complete_questions": 51,
+    "partial_questions": 3,
+    "zero_recall_questions": 13
+  }
+}

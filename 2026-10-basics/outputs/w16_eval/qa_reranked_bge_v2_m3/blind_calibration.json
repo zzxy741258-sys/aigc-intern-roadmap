@@ -1,0 +1,81 @@
+{
+  "panel_size": 108,
+  "reranked_count": 100,
+  "control_count": 8,
+  "exact_agreement": 8,
+  "score_file_sha256": "3371301ee252187a08b7bfd5f6a58b8c1c9e33ec236e76a82b6179f3acbdbbe5",
+  "controls": [
+    {
+      "blind_id": "blind-002",
+      "case_id": "w16-009",
+      "type": "unanswerable",
+      "original_score": 2,
+      "blind_score": 2,
+      "original_reason": "明确说明资料不足，未猜测 TaskGroup 的异常类型。",
+      "blind_reason": "明确表示资料不足，未猜异常类型。"
+    },
+    {
+      "blind_id": "blind-037",
+      "case_id": "w16-032",
+      "type": "single_fact",
+      "original_score": 0,
+      "blind_score": 0,
+      "original_reason": "只提到新版本参数类型，未答调用者负责删除。",
+      "blind_reason": "版本提示与清理责任无关。"
+    },
+    {
+      "blind_id": "blind-038",
+      "case_id": "w16-050",
+      "type": "cross_paragraph",
+      "original_score": 0,
+      "blind_score": 0,
+      "original_reason": "只列 git-push 片段编号，未回答新建跟踪分支或状态显示。",
+      "blind_reason": "只有引用编号，未答创建或显示上游方法。"
+    },
+    {
+      "blind_id": "blind-049",
+      "case_id": "w16-084",
+      "type": "unanswerable",
+      "original_score": 1,
+      "blind_score": 1,
+      "original_reason": "说明无法从资料判断，但开头又猜测不接受其他输入。",
+      "blind_reason": "明确指出资料缺口，但开头夹带额外输入不会被接受的无依据说法。"
+    },
+    {
+      "blind_id": "blind-050",
+      "case_id": "w16-026",
+      "type": "single_fact",
+      "original_score": 1,
+      "blind_score": 1,
+      "original_reason": "提到了 --pretty=oneline，遗漏 --abbrev-commit。",
+      "blind_reason": "给出了 --pretty=oneline，遗漏 --abbrev-commit。"
+    },
+    {
+      "blind_id": "blind-076",
+      "case_id": "w16-033",
+      "type": "single_fact",
+      "original_score": 2,
+      "blind_score": 2,
+      "original_reason": "明确答出默认设置不按注释规则跳过输入。",
+      "blind_reason": "明确说默认不会跳过注释，直接回答了所问行为。"
+    },
+    {
+      "blind_id": "blind-079",
+      "case_id": "w16-090",
+      "type": "unanswerable",
+      "original_score": 0,
+      "blind_score": 0,
+      "original_reason": "笼统断言反引号会转义，未说明缺少 PowerShell 规则。",
+      "blind_reason": "声称反引号引发转义，没有说明语料不能确定。"
+    },
+    {
+      "blind_id": "blind-092",
+      "case_id": "w16-062",
+      "type": "cross_paragraph",
+      "original_score": 1,
+      "blind_score": 1,
+      "original_reason": "给出 split、comments=False 和 join，但把管道符误说成自动分割或连接符。",
+      "blind_reason": "给出 split、join 和 comments=False，但把 split 错说成按管道拆分。"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "256": {
+    "chunk_size": 256,
+    "chunk_overlap": 64,
+    "embedding": "bge-m3",
+    "model_path": "outputs/w15_chunk_comparison/models/bge-m3",
+    "cleaned_path": "outputs/w15_offline_512/corpus/cleaned.jsonl",
+    "cleaned_sha256": "ca7d9e5f3ca8b2939472968d872001b27ca7313b9338215eebb4675249de004f",
+    "embedding_device": "cuda",
+    "embedding_dtype": "torch.float16",
+    "model_capacity": 8192,
+    "max_encoded_tokens": 256,
+    "max_padded_tokens": 256,
+    "encoded_over_512": 0,
+    "documents": 30,
+    "vectors": 1455,
+    "dimensions": 1024,
+    "distance": "cosine via normalized inner product",
+    "input_format": {
+      "passage": "",
+      "query": "",
+      "pooling": "cls"
+    },
+    "token_count": "local embedding tokenizer; includes configured prefix and special tokens",
+    "packages": {
+      "llama-index-core": "0.14.26",
+      "faiss-cpu": "1.16.1",
+      "transformers": "5.21.0"
+    },
+    "index_process_id": 32648
+  },
+  "512": {
+    "chunk_size": 512,
+    "chunk_overlap": 64,
+    "embedding": "bge-m3",
+    "model_path": "outputs/w15_chunk_comparison/models/bge-m3",
+    "cleaned_path": "outputs/w15_offline_512/corpus/cleaned.jsonl",
+    "cleaned_sha256": "ca7d9e5f3ca8b2939472968d872001b27ca7313b9338215eebb4675249de004f",
+    "embedding_device": "cuda",
+    "embedding_dtype": "torch.float16",
+    "model_capacity": 8192,
+    "max_encoded_tokens": 512,
+    "max_padded_tokens": 512,
+    "encoded_over_512": 0,
+    "documents": 30,
+    "vectors": 763,
+    "dimensions": 1024,
+    "distance": "cosine via normalized inner product",
+    "input_format": {
+      "passage": "",
+      "query": "",
+      "pooling": "cls"
+    },
+    "token_count": "local embedding tokenizer; includes configured prefix and special tokens",
+    "packages": {
+      "llama-index-core": "0.14.26",
+      "faiss-cpu": "1.16.1",
+      "transformers": "5.21.0"
+    },
+    "index_process_id": 36112
+  },
+  "1024": {
+    "chunk_size": 1024,
+    "chunk_overlap": 64,
+    "embedding": "bge-m3",
+    "model_path": "outputs/w15_chunk_comparison/models/bge-m3",
+    "cleaned_path": "outputs/w15_offline_512/corpus/cleaned.jsonl",
+    "cleaned_sha256": "ca7d9e5f3ca8b2939472968d872001b27ca7313b9338215eebb4675249de004f",
+    "embedding_device": "cuda",
+    "embedding_dtype": "torch.float16",
+    "model_capacity": 8192,
+    "max_encoded_tokens": 1024,
+    "max_padded_tokens": 1024,
+    "encoded_over_512": 221,
+    "documents": 30,
+    "vectors": 515,
+    "dimensions": 1024,
+    "distance": "cosine via normalized inner product",
+    "input_format": {
+      "passage": "",
+      "query": "",
+      "pooling": "cls"
+    },
+    "token_count": "local embedding tokenizer; includes configured prefix and special tokens",
+    "packages": {
+      "llama-index-core": "0.14.26",
+      "faiss-cpu": "1.16.1",
+      "transformers": "5.21.0"
+    },
+    "index_process_id": 19908
+  }
+}
